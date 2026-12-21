@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.15 AS uv-source
+FROM ghcr.io/astral-sh/uv:0.14.0 AS uv-source
 
 FROM ubuntu@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd AS base
 
